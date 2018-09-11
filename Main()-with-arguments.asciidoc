@@ -14,3 +14,8 @@ if __name__ == "__main__":
     required_args.add_argument("-o", "--AML", dest="AML", type=bool, default=False)
     arguments = parser.parse_args()
     main(arguments.input_file, arguments.AML)
+
+to get input boolean optional or if you given the argument then the function will activate by using action="store_true"
+required_args.add_argument(
+        "--AML", dest="AML", help="AML required output", action="store_true"
+    )

@@ -23,3 +23,8 @@ https://stackoverflow.com/questions/21285380/pandas-find-column-whose-name-conta
 to convert dataframe records to dictionary
 
 predicted_df.to_dict("records")
+
+to drop particular list of columns 
+col = [col1,col3..]
+df.drop(col, axis=1, inplace=Ture)
+

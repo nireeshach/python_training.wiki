@@ -1,8 +1,12 @@
 to insert new column into csv using dataframes at particular index
+            data.insert(loc=h + 1, column=similarity_col, value=emp_list)
+
 
 https://stackoverflow.com/questions/18674064/how-do-i-insert-a-column-at-a-specific-column-index-in-pandas
 
 to get column number or index number of a particular column
+            h = data.columns.get_loc(z)
+
 
 https://stackoverflow.com/questions/13021654/get-column-index-from-column-name-in-python-pandas
 

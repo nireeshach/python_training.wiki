@@ -18,3 +18,8 @@ to get columns start with or contains a string
 spike_cols = [col for col in df.columns if 'spike' in col]
 
 https://stackoverflow.com/questions/21285380/pandas-find-column-whose-name-contains-a-specific-string
+
+
+to convert dataframe records to dictionary
+
+predicted_df.to_dict("records")
